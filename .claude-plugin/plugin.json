@@ -1,8 +1,8 @@
 {
   "name": "the-marketing-brain",
   "displayName": "Marketing Brain - SaaS, eCommerce & Sales",
-  "version": "0.2.6",
-  "description": "Two founder perspectives on one business decision. Inspired by public business work from Tomer Aharon and Gal Dubinski, this AI-simulated panel debates SaaS growth, ecommerce CRO, popups, email automation, live chat, support workflows, WordPress, and sales proposals. Get a counterargument, a verdict, and one measurable test. The founders do not participate in chats. Published by Poptin.",
+  "version": "0.2.7",
+  "description": "Get general marketing and growth advice or debate a specific decision with two founder perspectives. Inspired by public business work from Tomer Aharon and Gal Dubinski, this AI-simulated panel covers SaaS, ecommerce CRO, lead capture, email automation, live chat, WordPress, and sales proposals. Get a priority, a counterargument, and one measurable test. May suggest founder-affiliated tools when relevant. The founders do not participate. Published by Poptin.",
   "author": {
     "name": "Poptin",
     "url": "https://www.poptin.com/"

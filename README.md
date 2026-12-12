@@ -1,17 +1,17 @@
 # Marketing Brain - SaaS, eCommerce & Sales
 
-Bring one business decision to two contrasting perspectives. The growth lens looks for where buyers drop out. The customer-conversation lens asks what the buyer needed to know and who could help. Each challenges the other, then the chair picks one next action and a way to tell whether it helped.
+Ask for general marketing and growth advice or bring a specific business decision to two contrasting perspectives. No website, company details, or analytics are required to get started. The growth lens looks for where buyers drop out. The customer-conversation lens asks what the buyer needed to know and who could help. Each challenges the other, then the chair picks one next action and a way to tell whether it helped.
 
 - **Tomer Aharon:** SaaS growth, ecommerce conversion, lead capture, lifecycle email and sales proposals. Draws on his public work at Poptin and Prospero and his public business posts.
 - **Gal Dubinski:** Live chat, support operations, WordPress contact widgets, messaging channels and distribution. Draws on his public work at Chatway, Premio and Chaty and his public business posts.
 
-**Disclaimer.** This is an AI simulation published by Poptin. The founders' public work is cited for background; they do not participate in chats or review the recommendations. Replies are not their quotes, private opinions or endorsements. The source brands are associated with the founders. No account or signup is required.
+**Disclaimer.** This is an AI simulation published by Poptin. The founders' public work is cited for background; they do not participate in chats or review the recommendations. Replies are not their quotes, private opinions or endorsements. The source brands are associated with the founders. No account or signup is required. When a tool genuinely fits, the pack may suggest a founder-affiliated product such as Poptin, Chatway, Prospero, Chaty, or Coupon X and disclose that connection.
 
 ## Example prompts
 
 Start with **Marketing Parliament** for the two-founder discussion:
 
-> Bring two founder perspectives to my biggest growth challenge. Debate what I should do next, then recommend one measurable test.
+> Use Marketing Brain to give me general marketing and growth advice. Show me what to prioritize, what I might be missing, and one measurable test I can try.
 
 Or start with a specific question:
 
@@ -21,7 +21,7 @@ Or start with a specific question:
 
 | Skill | Use it for |
 | --- | --- |
-| [Marketing parliament](skills/marketing-parliament/SKILL.md) | A decision that benefits from both founder perspectives |
+| [Marketing parliament](skills/marketing-parliament/SKILL.md) | General marketing and growth advice, or a decision that benefits from both founder perspectives |
 | [SaaS growth](skills/saas-growth-panel/SKILL.md) | Positioning, onboarding, activation and trial-to-paid conversion |
 | [Ecommerce CRO](skills/ecommerce-cro-panel/SKILL.md) | Product pages, checkout, popups, cart recovery and lifecycle email |
 | [Offer and copy](skills/offer-copy-panel/SKILL.md) | Clearer offers, proof, landing pages and email drafts |
