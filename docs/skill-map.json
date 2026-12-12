@@ -1,0 +1,48 @@
+{
+  "marketing-parliament": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "saas-growth-panel": [
+    0,
+    2,
+    3,
+    5
+  ],
+  "ecommerce-cro-panel": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "offer-copy-panel": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "audience-distribution-panel": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "support-channel-panel": [
+    0,
+    1,
+    3,
+    4,
+    5
+  ],
+  "proposal-sales-panel": [
+    0,
+    2,
+    3,
+    4
+  ]
+}

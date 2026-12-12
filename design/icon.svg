@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="A mint brain on a violet square">
+  <defs>
+    <linearGradient id="violet" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#35367a"/><stop offset="1" stop-color="#1c1c46"/>
+    </linearGradient>
+    <path id="hemisphere" d="M246 133C230 112 206 106 186 117C172 125 162 137 156 151C134 159 121 174 120 195C104 207 100 228 108 248C98 271 111 296 130 308C135 332 152 349 174 352C186 376 211 389 232 376C244 368 248 356 248 340V149C248 143 248 137 246 133Z"/>
+    <linearGradient id="mint" x2="0.25" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ebfff7"/><stop offset="1" stop-color="#a5f3cf"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0.50" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d0ffed"/><stop offset="1" stop-color="#81dfbe"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="105" fill="#1f204b"/>
+  <rect x="31" y="31" width="450" height="450" rx="88" fill="url(#violet)" stroke="#767bbb" stroke-width="3"/>
+  <g transform="translate(0 7)" fill="#141636" opacity=".35">
+    <use href="#hemisphere"/><use href="#hemisphere" transform="translate(512 0) scale(-1 1)"/>
+  </g>
+  <use href="#hemisphere" fill="url(#mint)"/>
+  <use href="#hemisphere" transform="translate(512 0) scale(-1 1)" fill="url(#sea)"/>
+  <g fill="none" stroke="#316960" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M185 153C169 166 170 184 185 193C195 199 210 197 221 189"/>
+    <path d="M129 234C151 223 171 231 179 247C187 263 200 269 216 264"/>
+    <path d="M151 304C166 293 182 292 194 304C205 316 206 331 198 342"/>
+    <path d="M327 153C343 166 342 184 327 193C317 199 302 197 291 189"/>
+    <path d="M383 234C361 223 341 231 333 247C325 263 312 269 296 264"/>
+    <path d="M361 304C346 293 330 292 318 304C307 316 306 331 314 342"/>
+  </g>
+</svg>

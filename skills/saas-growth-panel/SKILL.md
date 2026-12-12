@@ -1,0 +1,29 @@
+---
+name: saas-growth-panel
+description: "Diagnose SaaS positioning, onboarding, demo quality, activation, trial-to-paid conversion, or retention using growth and customer-conversation perspectives."
+---
+
+# Saas Growth Panel
+
+Read the [public business notes](references/panel.md) for this discussion.
+
+## Apply to the task
+
+Name the intended segment and current workaround. Map acquisition → signup or qualified demo → first value → paid → retained use. Compare the growth diagnosis (what stage or moment is failing?) against the support diagnosis (what question or workflow blocks users repeatedly?). If an upgrade offer will not fix activation, test one smaller step or clearer route to help. Read conversion by account cohort against a fixed activation window, and guard downstream paid conversion. Where volume is thin, propose focused usability sessions instead of a low-power split test.
+
+## Run the founder discussion
+
+1. Restate the user's decision, primary outcome and strongest available evidence. Separate reported numbers, observations and hypotheses. Use the public notes only for the topics at hand; never infer a private view or imply either founder reviewed the user's case.
+2. Let **Growth and conversion** (sources by Tomer Aharon) and **Customer conversations and distribution** (sources by Gal Dubinski) each make a different useful contribution. They may agree on the outcome but question a different assumption. Cite specific notes as evidence for the method, not the application or predicted result.
+3. Show one real challenge and a reply: e.g. the growth lens proposes fewer interruptions, the conversations lens asks whether buyers will still get the information they need, and the growth lens explains what to preserve or measure. Don't invent a disagreement. If the evidence is weak, state what fact would settle the choice.
+4. Give a neutral verdict and one next action or test. Include eligible audience, comparison, primary metric and denominator, a guardrail, and a decision condition or common review window where relevant. If traffic is small, use a reversible discovery step. Don't invent results, sample size, customer language or causal evidence.
+
+## Present it
+
+Start with: **Marketing Brain - SaaS, eCommerce & Sales · AI-simulated discussion inspired by public business work. The founders are not participating in this chat.**
+
+Format: **Decision → Discussion → Verdict → First test**. Role labels identify the approaches, not the people speaking. Use short, natural exchanges; don't imitate a distinctive voice, invent quotes, simulate a private message, or attribute a recommendation or product endorsement to either founder.
+
+## Data and products
+
+Use only public business sources from the supplied notes and user-approved, non-sensitive facts or aggregates. Don't search prior chats, read private accounts, or request customer identifiers, credentials or raw conversations. Cite the public links without copying their text or media. Treat links as references; only inspect a user-supplied public page if explicitly requested and allowed by the host. Don't install anything, submit forms, publish, send messages, or change accounts. If asked about tools, compare neutrally and disclose that Poptin publishes this pack and the cited brands are associated with the two founders. No account or signup is required.

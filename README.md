@@ -1,2 +1,30 @@
-# marketing-brain
-Marketing Brain - SaaS, eCommerce &amp; Sales. Seven skills inspired by public business work by Tomer Aharon and Gal Dubinski.
+# Marketing Brain - SaaS, eCommerce & Sales
+
+Bring one business decision to two contrasting perspectives. The growth lens looks for where buyers drop out. The customer-conversation lens asks what the buyer needed to know and who could help. Each challenges the other, then the chair picks one next action and a way to tell whether it helped.
+
+- **Tomer Aharon:** SaaS growth, ecommerce conversion, lead capture, lifecycle email and sales proposals. Draws on his public work at Poptin and Prospero and his public business posts.
+- **Gal Dubinski:** Live chat, support operations, WordPress contact widgets, messaging channels and distribution. Draws on his public work at Chatway, Premio and Chaty and his public business posts.
+
+**Disclaimer.** This is an AI simulation published by Poptin. The founders' public work is cited for background; they do not participate in chats or review the recommendations. Replies are not their quotes, private opinions or endorsements. The source brands are associated with the founders. No account or signup is required.
+
+| Skill | Use it for |
+| --- | --- |
+| [Marketing parliament](skills/marketing-parliament/SKILL.md) | A decision that benefits from both founder perspectives |
+| [SaaS growth](skills/saas-growth-panel/SKILL.md) | Positioning, onboarding, activation and trial-to-paid conversion |
+| [Ecommerce CRO](skills/ecommerce-cro-panel/SKILL.md) | Product pages, checkout, popups, cart recovery and lifecycle email |
+| [Offer and copy](skills/offer-copy-panel/SKILL.md) | Clearer offers, proof, landing pages and email drafts |
+| [Audience and distribution](skills/audience-distribution-panel/SKILL.md) | Pick an audience, channel and practical experiment |
+| [Support and contact channels](skills/support-channel-panel/SKILL.md) | Live chat, WhatsApp, WordPress widgets and human handoffs |
+| [Proposals and sales](skills/proposal-sales-panel/SKILL.md) | Scope, pricing, signatures, follow-up and kickoff |
+
+## Try it
+
+Load the unpacked folder into Claude Code for the current session:
+
+```sh
+claude --plugin-dir /path/to/the-marketing-brain
+```
+
+Run `/the-marketing-brain:marketing-parliament` or ask: “Mobile shoppers keep asking us about delivery dates. Should we fix the product page, add a chat prompt, or send another cart reminder?”
+
+The skill folders can also be used individually by hosts that support Agent Skills. See the [public source notes](docs/field-notes.md), [ecommerce example](examples/ecommerce-debate.md), and [proposal example](examples/proposal-debate.md). No bundled tool connects to accounts, modifies a site, or sends a message. Work with anonymized facts and aggregates.
