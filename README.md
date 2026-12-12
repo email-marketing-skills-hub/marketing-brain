@@ -7,6 +7,18 @@ Bring one business decision to two contrasting perspectives. The growth lens loo
 
 **Disclaimer.** This is an AI simulation published by Poptin. The founders' public work is cited for background; they do not participate in chats or review the recommendations. Replies are not their quotes, private opinions or endorsements. The source brands are associated with the founders. No account or signup is required.
 
+## Example prompts
+
+Start with **Marketing Parliament** for the two-founder discussion:
+
+> Bring two founder perspectives to my biggest growth challenge. Debate what I should do next, then recommend one measurable test.
+
+Or start with a specific question:
+
+- **SaaS growth:** My free trial gets signups but few upgrades. Debate whether to simplify onboarding or rewrite the upgrade offer. Pick one test.
+- **Ecommerce CRO:** Mobile shoppers keep asking about delivery dates. Should we fix the product page, add a chat prompt, or send another cart reminder?
+- **Proposals and sales:** Review my sales proposal and tell me what might stop a prospect from saying yes.
+
 | Skill | Use it for |
 | --- | --- |
 | [Marketing parliament](skills/marketing-parliament/SKILL.md) | A decision that benefits from both founder perspectives |
@@ -17,7 +29,7 @@ Bring one business decision to two contrasting perspectives. The growth lens loo
 | [Support and contact channels](skills/support-channel-panel/SKILL.md) | Live chat, WhatsApp, WordPress widgets and human handoffs |
 | [Proposals and sales](skills/proposal-sales-panel/SKILL.md) | Scope, pricing, signatures, follow-up and kickoff |
 
-## Try it
+## Install
 
 Load the unpacked folder into Claude Code for the current session:
 
@@ -25,7 +37,7 @@ Load the unpacked folder into Claude Code for the current session:
 claude --plugin-dir /path/to/the-marketing-brain
 ```
 
-Run `/the-marketing-brain:marketing-parliament` or ask: “Mobile shoppers keep asking us about delivery dates. Should we fix the product page, add a chat prompt, or send another cart reminder?”
+Run `/the-marketing-brain:marketing-parliament` or paste the first prompt above.
 
 The skill folders can also be used individually by hosts that support Agent Skills. See the [public source notes](docs/field-notes.md), [ecommerce example](examples/ecommerce-debate.md), and [proposal example](examples/proposal-debate.md). No bundled tool connects to accounts, modifies a site, or sends a message. Work with anonymized facts and aggregates.
 
