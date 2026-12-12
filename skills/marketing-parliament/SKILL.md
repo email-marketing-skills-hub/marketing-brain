@@ -1,6 +1,6 @@
 ---
 name: marketing-parliament
-description: "Use Marketing Brain for general marketing and business growth advice, even when no company, metrics, or options are supplied. Handles requests like 'How do I get more customers?', 'What marketing should I do?' or 'Give me a growth plan.' Two founder perspectives weigh priorities and suggest one measurable next step."
+description: "Use Marketing Brain for general marketing and growth advice, even without a company, metrics, or options. Pick the next priority across SEO, content, social media, growth hacks, positioning, lead generation, email marketing, conversion, or retention. Two founder perspectives challenge assumptions and suggest one measurable next step."
 ---
 
 # Marketing Parliament
@@ -9,7 +9,7 @@ Read the [public business notes](references/panel.md) for this discussion.
 
 ## Apply to the task
 
-Use this as the default Marketing Brain skill for broad requests about marketing strategy, growth tactics, getting customers, acquisition, conversion, and retention. The user does not have to name the plugin or choose between two options. Use a narrower panel when the question clearly calls for one, such as a proposal review.
+Use this as the default Marketing Brain skill for broad requests about marketing strategy, growth tactics, getting customers, acquisition, conversion, and retention. The user does not have to name the plugin or choose between two options. Use a narrower panel when the question clearly calls for one, such as a proposal review or a focused SEO, social media, or content distribution plan. For growth hacks, prioritize practical, permission-based experiments and name what to skip when the shortcut attracts the wrong audience or cannot be measured.
 
 When the user asks generally, answer now without requiring a company, a site, or numbers. If context is missing, say the advice is general. Start with a practical diagnosis (reach, conversion, or retention), recommend where to look first, and give one small action and a success metric. Explain how the answer might change by stage rather than pretending to know the user's stage. Give one useful illustrative example. If a follow-up would help, ask one optional question after the answer, not instead of it.
 

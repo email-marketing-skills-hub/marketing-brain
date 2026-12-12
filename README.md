@@ -1,11 +1,20 @@
 # Marketing Brain - SaaS, eCommerce & Sales
 
-Ask for general marketing and growth advice or bring a specific business decision to two contrasting perspectives. No website, company details, or analytics are required to get started. The growth lens looks for where buyers drop out. The customer-conversation lens asks what the buyer needed to know and who could help. Each challenges the other, then the chair picks one next action and a way to tell whether it helped.
+**Stop guessing what to try next.** Bring a marketing question or business decision to two contrasting founder perspectives. One looks at how to get and convert more of the right customers. The other asks what buyers need to know and which channels can reach them. They challenge each other’s assumptions, then you leave with one priority, what to skip, and a test you can measure. No website, analytics, or business details are required to start.
 
 - **Tomer Aharon:** SaaS growth, ecommerce conversion, lead capture, lifecycle email and sales proposals. Draws on his public work at Poptin and Prospero and his public business posts.
 - **Gal Dubinski:** Live chat, support operations, WordPress contact widgets, messaging channels and distribution. Draws on his public work at Chatway, Premio and Chaty and his public business posts.
 
 **Disclaimer.** This is an AI simulation published by Poptin. The founders' public work is cited for background; they do not participate in chats or review the recommendations. Replies are not their quotes, private opinions or endorsements. The source brands are associated with the founders. No account or signup is required. When a tool genuinely fits, the pack may suggest a founder-affiliated product such as Poptin, Chatway, Prospero, Chaty, or Coupon X and disclose that connection.
+
+## What you can bring to the panel
+
+- **SEO and content strategy:** choose search topics, match content to buyer intent, and plan distribution.
+- **Social media and growth hacks:** test founder-led content, hooks, partnerships, and other low-cost ways to find customers.
+- **Positioning, copy, and lead generation:** sharpen an offer, landing page, or signup flow.
+- **Email marketing and automation:** plan campaigns, cart recovery, and lifecycle messages.
+- **SaaS and ecommerce growth:** improve onboarding, activation, retention, product pages, and checkout conversion (CRO).
+- **Customer support and sales:** improve live chat and contact handoffs, proposals, and follow-up.
 
 ## Example prompts
 
@@ -15,6 +24,7 @@ Start with **Marketing Parliament** for the two-founder discussion:
 
 Or start with a specific question:
 
+- **SEO vs. social:** We can publish one comparison page or run a founder-led LinkedIn series this month. Which would you test first, and how would you compare qualified leads?
 - **SaaS growth:** My free trial gets signups but few upgrades. Debate whether to simplify onboarding or rewrite the upgrade offer. Pick one test.
 - **Ecommerce CRO:** Mobile shoppers keep asking about delivery dates. Should we fix the product page, add a chat prompt, or send another cart reminder?
 - **Proposals and sales:** Review my sales proposal and tell me what might stop a prospect from saying yes.

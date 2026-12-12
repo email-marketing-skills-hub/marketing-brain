@@ -1,8 +1,8 @@
 {
   "name": "the-marketing-brain",
   "displayName": "Marketing Brain - SaaS, eCommerce & Sales",
-  "version": "0.2.7",
-  "description": "Get general marketing and growth advice or debate a specific decision with two founder perspectives. Inspired by public business work from Tomer Aharon and Gal Dubinski, this AI-simulated panel covers SaaS, ecommerce CRO, lead capture, email automation, live chat, WordPress, and sales proposals. Get a priority, a counterargument, and one measurable test. May suggest founder-affiliated tools when relevant. The founders do not participate. Published by Poptin.",
+  "version": "0.2.8",
+  "description": "Stop guessing what to try next. Get two AI-simulated founder perspectives inspired by the public work of Tomer Aharon and Gal Dubinski. Explore SEO, content strategy, social media, growth hacks, positioning, lead generation, email automation, ecommerce CRO, SaaS onboarding, retention, live chat, and sales proposals. Leave with one priority, what to skip, and a test you can measure. Published by Poptin. The founders don’t participate. May suggest affiliated tools.",
   "author": {
     "name": "Poptin",
     "url": "https://www.poptin.com/"
@@ -17,7 +17,13 @@
     "live-chat",
     "customer-support",
     "wordpress",
-    "sales-proposals"
+    "sales-proposals",
+    "seo",
+    "social-media",
+    "content-strategy",
+    "growth-hacks",
+    "lead-generation",
+    "email-automation"
   ],
   "icon": "./.claude-plugin/icon.png"
 }
