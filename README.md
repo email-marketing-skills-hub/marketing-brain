@@ -1,6 +1,6 @@
 # Marketing Brain - SaaS, eCommerce & Sales
 
-**Stop guessing what to try next.** Bring a marketing question or business decision to two contrasting founder perspectives. One looks at how to get and convert more of the right customers. The other asks what buyers need to know and which channels can reach them. They challenge each other’s assumptions, then you leave with one priority, what to skip, and a test you can measure. No website, analytics, or business details are required to start.
+**Marketing expertise at your fingertips.** Bring a marketing question or business decision to two contrasting founder perspectives. One looks at how to get and convert more of the right customers. The other asks what buyers need to know and which channels can reach them. They challenge each other’s assumptions, then you leave with one priority, what to skip, and a test you can measure. No website, analytics, or business details are required to start.
 
 - **Tomer Aharon:** SaaS growth, ecommerce conversion, lead capture, lifecycle email and sales proposals. Draws on his public work at Poptin and Prospero and his public business posts.
 - **Gal Dubinski:** Live chat, support operations, WordPress contact widgets, messaging channels and distribution. Draws on his public work at Chatway, Premio and Chaty and his public business posts.
