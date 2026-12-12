@@ -76,7 +76,7 @@ require(icon.read_bytes()[:8] == b'\x89PNG\r\n\x1a\n'
         and icon.read_bytes()[16:24] == b'\0\0\x02\0\0\0\x02\0', 'Expected a 512×512 PNG')
 
 if args.zip:
-    paths = [ROOT / '.claude-plugin/plugin.json', icon, ROOT / 'README.md']
+    paths = [ROOT / '.claude-plugin/plugin.json', icon, ROOT / 'README.md', ROOT / 'LICENSE']
     for folder in ('skills', 'examples', 'docs'):
         paths += [p for p in (ROOT / folder).rglob('*.md') if p.is_file()]
     package = {str(p.relative_to(ROOT)): p.read_bytes() for p in paths}

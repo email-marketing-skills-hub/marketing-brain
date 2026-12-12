@@ -28,3 +28,7 @@ claude --plugin-dir /path/to/the-marketing-brain
 Run `/the-marketing-brain:marketing-parliament` or ask: “Mobile shoppers keep asking us about delivery dates. Should we fix the product page, add a chat prompt, or send another cart reminder?”
 
 The skill folders can also be used individually by hosts that support Agent Skills. See the [public source notes](docs/field-notes.md), [ecommerce example](examples/ecommerce-debate.md), and [proposal example](examples/proposal-debate.md). No bundled tool connects to accounts, modifies a site, or sends a message. Work with anonymized facts and aggregates.
+
+## License
+
+[Restricted-use license](LICENSE): you can install and use the pack for personal or internal business purposes. This license does not authorize redistribution or resale.
