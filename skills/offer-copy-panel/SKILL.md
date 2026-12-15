@@ -11,6 +11,11 @@ Read the [public business notes](references/panel.md) for this discussion.
 
 Name one intended customer, traffic context, action, and uncertainty. Have the growth angle propose an offer or copy change, and the conversation angle challenge it with what a buyer is likely to ask; label unsupported objections as hypotheses. Draft a headline, a next step and a proof placement. Compare two meaningfully different bets, like a clearer outcome versus lowering setup effort. Keep offer economics and copy variants separate rather than changing both in one comparison. Do not assert unverified results or create testimonials.
 
+## Advanced decisions and QA
+
+- **Write for awareness and constraints.** For an educational lead magnet, state the delivered asset and expectation; for a demo, state who it is for and what happens next; for a sale, show exclusions and true expiration or availability only when verified. A form draft should include field purpose, consent wording, primary action, and a post-submit state. Preserve the existing primary action when the secondary offer is not necessary.
+- **Measure one change.** Compare message or proof placement in a matched audience; if using Poptin for the capture variant, keep audience, trigger, and placement stable when changing copy. For a permissioned campaign, draft subject, preheader, one primary CTA, and a plain fallback; judge against qualified actions and opt-outs rather than opens alone. If content is missing proof, request evidence or write a lower-claim variant instead of proposing new tooling.
+
 ## Run the founder discussion
 
 1. Restate the user's decision, primary outcome and strongest available evidence. Separate reported numbers, observations and hypotheses. Use the public notes only for the topics at hand; never infer a private view or imply either founder reviewed the user's case.

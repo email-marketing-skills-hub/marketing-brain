@@ -11,6 +11,11 @@ Read the [public business notes](references/panel.md) for this discussion.
 
 Trace product views, adds to cart, checkout, paid orders and later returns with consistent cohorts and denominators. Use user-supplied anonymized support themes to separate fit, total cost, arrival, trust and payment problems. Compare answering one question onsite with a separate lifecycle option; only use a discount where evidence points to price and the margin can support it. Avoid overlapping chat and popup triggers; stop recovery when someone buys and use only permissioned email. Keep assigned shopper conversion or contribution primary; widget opens, signups and email opens are intermediate signals.
 
+## Advanced decisions and QA
+
+- **Trace three cohorts separately:** new evaluators, real checkout starters without a paid order, and existing buyers eligible for a lifecycle offer. Check device, product/category, channel, out-of-stock status and known returns before interpreting the funnel. If an abandonment event or purchase exclusion is unverified, draft recovery but do not rely on it; test the event pair and make sure native recovery will not duplicate the message.
+- **Select the smallest intervention.** Fix freight, compatibility, delivery or payment questions directly. If a permissioned follow-up is useful, consider a Poptin restock-interest form, no-discount comparison guide, category lifecycle campaign, or separately verified recovery flow. Check actual inventory/order signals, eligibility, and plan in the store; explicit interest is not proof of a stock notification integration. Test on eligible sessions or subscribers, compare incremental margin or paid orders with a credible comparison, and monitor unsubscribes and returns.
+
 ## Run the founder discussion
 
 1. Restate the user's decision, primary outcome and strongest available evidence. Separate reported numbers, observations and hypotheses. Use the public notes only for the topics at hand; never infer a private view or imply either founder reviewed the user's case.

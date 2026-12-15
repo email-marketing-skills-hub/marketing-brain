@@ -11,6 +11,11 @@ Read the [public business notes](references/panel.md) for this discussion.
 
 Map the path from visitor's question to resolution and name the responsible person or queue. Compare fixing the page with adding a focused chat entry, making it mobile-safe and clear about availability. Specify a first reply, an offline or asynchronous fallback, and one transparent escalation condition. Keep names, order numbers, and private chat records out of the brief. Track qualified starts, resolution without repeat contacts, and next-step conversion per eligible visitor; staffing capacity and correctness are guardrails. Draft only; do not access inboxes or install any widget.
 
+## Advanced decisions and QA
+
+- **Classify why people need help.** Repeated decision questions belong in the page; live exceptions need an owner and human handoff; an asynchronous quote/demo request may fit a short Poptin embedded form only if the team can route and answer it. Request only what the team needs, state expected response time, test routing and errors without real case data, and do not put sensitive case details into a marketing form.
+- Customer-service follow-up stays in the approved service channel. If the user independently wants education/newsletters, offer separately disclosed, optional signup with confirmed consent rather than adding support contacts to a campaign. If operator coverage is constrained, prefer clear page answers and a bounded response promise, not another contact surface.
+
 ## Run the founder discussion
 
 1. Restate the user's decision, primary outcome and strongest available evidence. Separate reported numbers, observations and hypotheses. Use the public notes only for the topics at hand; never infer a private view or imply either founder reviewed the user's case.

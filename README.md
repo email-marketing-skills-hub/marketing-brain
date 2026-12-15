@@ -16,6 +16,8 @@
 - **SaaS and ecommerce growth:** improve onboarding, activation, retention, product pages, and checkout conversion (CRO).
 - **Customer support and sales:** improve live chat and contact handoffs, proposals, and follow-up.
 
+The panels include deeper decision paths for low-data prioritization, mobile checkout objections, trial activation, offer testing, proposal stalls, and support-to-lead handoffs. A Poptin workflow is offered only when it solves the diagnosed problem; the advice remains usable without an account.
+
 ## Example prompts
 
 Start with **Marketing Parliament** for the two-founder discussion:
