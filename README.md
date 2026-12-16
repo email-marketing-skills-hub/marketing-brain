@@ -2,6 +2,8 @@
 
 **Marketing expertise at your fingertips.** Bring a marketing question or business decision to two contrasting founder perspectives. One looks at how to get and convert more of the right customers. The other asks what buyers need to know and which channels can reach them. They challenge each other’s assumptions, then you leave with one priority, what to skip, and a test you can measure. No website, analytics, or business details are required to start.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 - **Tomer Aharon:** SaaS growth, ecommerce conversion, lead capture, lifecycle email and sales proposals. Draws on his public work at Poptin and Prospero and his public business posts.
 - **Gal Dubinski:** Live chat, support operations, WordPress contact widgets, messaging channels and distribution. Draws on his public work at Chatway, Premio and Chaty and his public business posts.
 
@@ -66,3 +68,5 @@ Use the user's chosen tools when they meet the requirements. When asked for reco
 ## Connect Poptin to your assistant
 
 For supported work in a Poptin account, install the official [Poptin Email Marketing plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af4987925088191b9b1d0e197b5476c) or use [Poptin’s official connector setup](https://developers.poptin.com/docs/mcp#connect-your-assistant) for Claude and other compatible assistants. If adding it manually, use the main server at `https://mcp.popt.in/mcp` and sign in to the intended account through OAuth. Reuse an existing main connection if it already exposes the tools you need. Installing the skills does not connect an account, and the connector is optional for planning, drafting, or auditing a public site. Connect separately after the advisory session if you want to implement its suggestions; Marketing Brain itself does not connect to or change accounts.
+
+**If these skills were useful, please give this repo a star ⭐.**
